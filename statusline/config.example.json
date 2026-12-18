@@ -1,0 +1,9 @@
+{
+  "name": "JARVIS",
+  "baseBranch": "develop",
+  "envBranches": ["develop", "staging", "main", "master"],
+  "mrRepos": [
+    { "label": "BE", "path": "C:/work/my-backend" },
+    { "label": "FE", "path": "C:/work/my-frontend" }
+  ]
+}
